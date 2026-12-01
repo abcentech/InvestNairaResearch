@@ -1,5 +1,165 @@
 [
  {
+  "id": 46,
+  "slug": "issue-46",
+  "name": "Naira Alpha v38",
+  "subject": "60% Off a Price Nobody Ever Paid.",
+  "sentDate": "2026-11-28",
+  "bytes": 51741
+ },
+ {
+  "id": 45,
+  "slug": "issue-45",
+  "name": "Naira Alpha v37",
+  "subject": "Your Landlord Has Been Borrowing From You",
+  "sentDate": "2026-11-21",
+  "bytes": 61979
+ },
+ {
+  "id": 44,
+  "slug": "issue-44",
+  "name": "Naira Alpha v37",
+  "subject": "Solomon Took Forty Years. Nvidia Took Four Days.",
+  "sentDate": "2026-11-14",
+  "bytes": 62991
+ },
+ {
+  "id": 43,
+  "slug": "issue-43",
+  "name": "Naira Alpha v36",
+  "subject": "The Light Bill NEPA Never Sends You",
+  "sentDate": "2026-11-07",
+  "bytes": 61392
+ },
+ {
+  "id": 42,
+  "slug": "issue-42",
+  "name": "Naira Alpha v35",
+  "subject": "1,333 Years, Seven Prados, and the Car India Built at Home",
+  "sentDate": "2026-10-31",
+  "bytes": 989
+ },
+ {
+  "id": 41,
+  "slug": "issue-41",
+  "name": "Naira Alpha v34",
+  "subject": "Day 15: The Day \u20a670,000 Runs Out of Food",
+  "sentDate": "2026-10-24",
+  "bytes": 50972
+ },
+ {
+  "id": 40,
+  "slug": "issue-40",
+  "name": "Naira Alpha v33",
+  "subject": "\u201cMen Dey.\u201d A \u20a61m-a-Month Allowance Needs About \u20a663.5m?",
+  "sentDate": "2026-10-17",
+  "bytes": 56934
+ },
+ {
+  "id": 39,
+  "slug": "issue-39",
+  "name": "Naira Alpha v32",
+  "subject": "Moove Left the Keys. Who Holds Yours?",
+  "sentDate": "2026-10-10",
+  "bytes": 75826
+ },
+ {
+  "id": 38,
+  "slug": "issue-38",
+  "name": "Naira Alpha v31",
+  "subject": "Free at 66. Your Bills Never Got the Memo.",
+  "sentDate": "2026-10-03",
+  "bytes": 81670
+ },
+ {
+  "id": 37,
+  "slug": "issue-37",
+  "name": "Naira Alpha v30",
+  "subject": "They Cut 350. Your Savings Heard It First.",
+  "sentDate": "2026-09-26",
+  "bytes": 74269
+ },
+ {
+  "id": 36,
+  "slug": "issue-36",
+  "name": "Naira Alpha v29",
+  "subject": "Dangote, We Need a Board Meeting",
+  "sentDate": "2026-09-19",
+  "bytes": 88445
+ },
+ {
+  "id": 35,
+  "slug": "issue-35",
+  "name": "Naira Alpha v28",
+  "subject": "Is the Dangote Refinery Worth \u20a6525 a Share?",
+  "sentDate": "2026-09-12",
+  "bytes": 78303
+ },
+ {
+  "id": 33,
+  "slug": "issue-33",
+  "name": "Naira Alpha v27",
+  "subject": "Your Bank Pays You 7.95%. Prices Are Rising 15.43%.",
+  "sentDate": "2026-09-05",
+  "bytes": 85266
+ },
+ {
+  "id": 32,
+  "slug": "issue-32",
+  "name": "Naira Alpha v26",
+  "subject": "Are You Buying the Dangote?",
+  "sentDate": "2026-08-29",
+  "bytes": 69831
+ },
+ {
+  "id": 31,
+  "slug": "issue-31",
+  "name": "Naira Alpha v25",
+  "subject": "103 Days Now Pays More Than Nine Years",
+  "sentDate": "2026-08-22",
+  "bytes": 68314
+ },
+ {
+  "id": 30,
+  "slug": "issue-30",
+  "name": "Naira Alpha v24",
+  "subject": "20.10% Was Never Yours. Until Wednesday.",
+  "sentDate": "2026-08-15",
+  "bytes": 82747
+ },
+ {
+  "id": 29,
+  "slug": "issue-29",
+  "name": "Naira Alpha v23",
+  "subject": "\u20a6715 Billion. 43 Insurers Cleared. Two Licences Gone.",
+  "sentDate": "2026-08-08",
+  "bytes": 66478
+ },
+ {
+  "id": 28,
+  "slug": "issue-28",
+  "name": "Naira Alpha v22",
+  "subject": "MTN Made \u20a6707 Billion in Six Months",
+  "sentDate": "2026-08-01",
+  "bytes": 94164
+ },
+ {
+  "id": 27,
+  "slug": "issue-27",
+  "name": "Naira Alpha v21",
+  "subject": "He Asked for Dollars. They Said No. He Got 14% More of Them.",
+  "sentDate": "2026-07-25",
+  "bytes": 71320
+ },
+ {
+  "id": 26,
+  "slug": "issue-26",
+  "name": "Naira Alpha v20",
+  "subject": "Your Petrol Now Prices in Dollars. Your Salary Doesn\u2019t.",
+  "sentDate": "2026-07-18",
+  "bytes": 52480
+ },
+ {
   "id": 24,
   "slug": "issue-24",
   "name": "Naira Alpha v19",
