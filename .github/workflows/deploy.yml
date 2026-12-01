@@ -1,8 +1,7 @@
 name: Deploy to GitHub Pages
 
 on:
-  push:
-    branches: ["main"]
+  # Automatic deploys use deploy-pages.yml to include runtime config.
   workflow_dispatch:
 
 permissions:
